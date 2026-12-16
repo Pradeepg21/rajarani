@@ -51,7 +51,7 @@ Realtime Database → Data → hover over `rooms` → delete. Games in progress 
 - Phone screenshots: up to 8 from `store/screenshots/phone/` (suggested: 01, 02, 03, 04, 05, 06, 07, 08)
 - 7-inch and 10-inch tablet screenshots: `store/screenshots/tablet7/`, `store/screenshots/tablet10/` (optional)
 - Category: **Card**. Contact email: **support.satyadigital@gmail.com** (shown publicly on the store page).
-- Add **Hindi – hi-IN** as a translation if you want the Hindi short description shown to Hindi users.
+- Language: **English (India)** only. Don't add translations.
 
 ## Step 3 — App content (Policy → App content)
 
@@ -113,13 +113,6 @@ First test version of Raja Mantri Chor Sipahi!
 • Real paper chits, English + Hindi, scoreboard, rule book and help
 Please report bugs and ideas to the feedback link. Thank you!
 </en-IN>
-<hi-IN>
-राजा मंत्री चोर सिपाही का पहला टेस्ट वर्ज़न!
-• कंप्यूटर के साथ, एक फ़ोन पर दोस्तों के साथ, या ऑनलाइन खेलें
-• ऑनलाइन: रूम बनाएँ और 6 अक्षर का कोड कहीं भी बैठे दोस्तों को भेजें, या एक ही Wi-Fi पर खेलें
-• असली जैसी पर्चियाँ, हिंदी + अंग्रेज़ी, स्कोरबोर्ड, नियम पुस्तिका और मदद
-कोई गड़बड़ी या सुझाव हो तो फ़ीडबैक लिंक पर बताएँ। धन्यवाद!
-</hi-IN>
 ```
 
 ### Message for testers

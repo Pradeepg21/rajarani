@@ -1,6 +1,7 @@
 # Play Store listing — Raja Mantri Chor Sipahi
 
 ## App details
+- **Store listing language**: English (India) only. No translations.
 - **App name** (max 30): `Raja Mantri Chor Sipahi`
 - **Package**: `com.satya.rajarani`
 - **Category**: Games → Card (or Casual)
@@ -11,18 +12,13 @@
 - **Target audience**: 13+ is simplest. If you choose younger age groups, the Families policy applies.
 
 ## Short description (max 80 chars)
-English (77):
 ```
 The classic Indian chit game! Play vs computer, with friends or online by code.
-```
-Hindi (optional translation):
-```
-पर्चियों का मज़ेदार खेल — कंप्यूटर, दोस्तों या ऑनलाइन रूम कोड से खेलें!
 ```
 
 ## Full description (max 4000 chars)
 ```
-👑 RAJA MANTRI CHOR SIPAHI — राजा मंत्री चोर सिपाही
+👑 RAJA MANTRI CHOR SIPAHI
 
 The childhood favourite is back! Four folded paper chits, four secret roles, and one question: who is the Chor?
 
@@ -51,12 +47,6 @@ Raja Mantri Chor Sipahi is the classic Indian chit game, now with real-looking n
 • Sound effects and vibration (can be turned off)
 • Works on phones and tablets
 • No ads, no sign-up, no tracking
-
-राजा मंत्री चोर सिपाही — बचपन का वही मज़ेदार खेल, अब आपके फ़ोन पर!
-• कंप्यूटर के साथ खेलें
-• एक ही फ़ोन पर दोस्तों के साथ खेलें
-• ऑनलाइन: रूम कोड से कहीं भी बैठे दोस्तों के साथ, या एक ही Wi-Fi पर
-• असली जैसी कागज़ की पर्चियाँ, स्कोरबोर्ड, नियम पुस्तिका और मदद
 
 Call your friends, pick a chit, and keep a straight face! 😄
 ```
