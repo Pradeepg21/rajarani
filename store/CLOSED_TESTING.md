@@ -9,8 +9,8 @@ Store text and graphics are in [`listing.md`](listing.md).
 | Package | `com.satya.rajarani` (cannot be changed after the first upload) |
 | Version | 1.0 (versionCode 1) |
 | Upload file | `store/release/raja-mantri-chor-sipahi-v1.0.aab` (built locally; not in git) |
-| Privacy policy URL | https://pradeepg21.github.io/rajarani/privacy-policy.html |
-| Support / contact | https://github.com/Pradeepg21/rajarani/issues |
+| Privacy policy URL | The public web address of `docs/privacy-policy.html` (see "Privacy policy hosting" below) |
+| Support / contact | support.satyadigital@gmail.com |
 | Min / target Android | 7.0 (API 24) / API 37 |
 
 ---
@@ -50,14 +50,14 @@ Realtime Database → Data → hover over `rooms` → delete. Games in progress 
 - Feature graphic: `store/graphics/feature_graphic_1024x500.png`
 - Phone screenshots: up to 8 from `store/screenshots/phone/` (suggested: 01, 02, 03, 04, 05, 06, 07, 08)
 - 7-inch and 10-inch tablet screenshots: `store/screenshots/tablet7/`, `store/screenshots/tablet10/` (optional)
-- Category: **Card**. Contact email: required by Play, and shown publicly on the store page.
+- Category: **Card**. Contact email: **support.satyadigital@gmail.com** (shown publicly on the store page).
 - Add **Hindi – hi-IN** as a translation if you want the Hindi short description shown to Hindi users.
 
 ## Step 3 — App content (Policy → App content)
 
 | Section | Answer |
 |---|---|
-| Privacy policy | https://pradeepg21.github.io/rajarani/privacy-policy.html |
+| Privacy policy | The public web address of `docs/privacy-policy.html` |
 | Ads | No, my app does not contain ads |
 | App access | All functionality is available without special access (no login) |
 | Content rating | Run the IARC questionnaire: category **Game**. Violence, fear, sexuality, language, drugs: **No**. Gambling: **No real-money gambling, no simulated gambling** (it is a points-based chit game). User interaction: **Yes, users can interact** (room-code multiplayer shares the player nickname with other players), no chat, no sharing of location. Expected rating: Everyone / PEGI 3 / IARC 3+ |
@@ -92,7 +92,7 @@ Nothing else is collected: no location, contacts, device IDs, analytics or crash
 
 1. **Test and release → Testing → Closed testing → Create track** (or use the default "Closed testing – Alpha").
 2. **Countries/regions**: add India (and any others your testers are in).
-3. **Testers**: create an email list with the testers' Gmail addresses, or use a Google Group. Add a feedback email or URL (you can use the GitHub Issues link).
+3. **Testers**: create an email list with the testers' Gmail addresses, or use a Google Group. Feedback email: support.satyadigital@gmail.com.
 4. **Create new release**:
    - Play App Signing: accept (Google keeps the app signing key; your file `keystore/upload-keystore.jks` is the **upload key**).
    - Upload `store/release/raja-mantri-chor-sipahi-v1.0.aab`.
@@ -128,7 +128,7 @@ Hi! Please help me test my game "Raja Mantri Chor Sipahi".
 1) Open this link on your Android phone and tap "Become a tester": <opt-in link>
 2) Install the app from the Play Store link on that page.
 3) Try all modes, especially Play Online → Create a Room, and share the code with another tester.
-Please keep the app installed for at least 14 days. Send bugs or ideas here: https://github.com/Pradeepg21/rajarani/issues
+Please keep the app installed for at least 14 days. Send bugs or ideas to support.satyadigital@gmail.com
 ```
 
 ## What to test
@@ -140,6 +140,11 @@ Please keep the app installed for at least 14 days. Send bugs or ideas here: htt
 - [ ] Wi-Fi: host and join on the same Wi-Fi, and through a phone hotspot
 - [ ] Rule Book, Help, Settings (sound/vibration), Hindi text displays correctly
 - [ ] Tablet and small phone layouts
+
+## Privacy policy hosting
+Play needs a public web link to the privacy policy. The page is `docs/privacy-policy.html` (a copy is in
+`store/privacy_policy.html`). Host it under a name you are happy to show, for example a free Google Site
+created with the support account, and paste that link into Play Console.
 
 ## Keep safe (never upload to GitHub)
 - `keystore/upload-keystore.jks` and `keystore.properties`: the upload key and its password. Back them up

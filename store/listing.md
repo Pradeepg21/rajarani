@@ -79,4 +79,4 @@ the Data safety answers, content rating answers, release notes and the tester ch
 The plain, unframed captures from the emulator are in `raw/`, if you prefer them.
 
 ## Privacy policy
-Hosted at https://pradeepg21.github.io/rajarani/privacy-policy.html (source: `docs/privacy-policy.html`, copy in `privacy_policy.html`).
+Source: `docs/privacy-policy.html` (copy in `privacy_policy.html`). See "Privacy policy hosting" in `CLOSED_TESTING.md`.

@@ -47,4 +47,4 @@ To run the transport test against a database: `RR_RTDB=<database url> ./gradlew 
 | `docs/` | Website and privacy policy (GitHub Pages) |
 
 ## Privacy
-See the [privacy policy](https://pradeepg21.github.io/rajarani/privacy-policy.html).
+See the [privacy policy](docs/privacy-policy.html). Support: support.satyadigital@gmail.com.
