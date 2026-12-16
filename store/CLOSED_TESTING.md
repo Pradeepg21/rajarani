@@ -9,7 +9,7 @@ Store text and graphics are in [`listing.md`](listing.md).
 | Package | `com.satya.rajarani` (cannot be changed after the first upload) |
 | Version | 1.0 (versionCode 1) |
 | Upload file | `store/release/raja-mantri-chor-sipahi-v1.0.aab` (built locally; not in git) |
-| Privacy policy URL | The public web address of `docs/privacy-policy.html` (see "Privacy policy hosting" below) |
+| Privacy policy URL | https://pradeepg21.github.io/rajarani/privacy-policy.html |
 | Support / contact | support.satyadigital@gmail.com |
 | Min / target Android | 7.0 (API 24) / API 37 |
 
@@ -57,7 +57,7 @@ Realtime Database → Data → hover over `rooms` → delete. Games in progress 
 
 | Section | Answer |
 |---|---|
-| Privacy policy | The public web address of `docs/privacy-policy.html` |
+| Privacy policy | https://pradeepg21.github.io/rajarani/privacy-policy.html |
 | Ads | No, my app does not contain ads |
 | App access | All functionality is available without special access (no login) |
 | Content rating | Run the IARC questionnaire: category **Game**. Violence, fear, sexuality, language, drugs: **No**. Gambling: **No real-money gambling, no simulated gambling** (it is a points-based chit game). User interaction: **Yes, users can interact** (room-code multiplayer shares the player nickname with other players), no chat, no sharing of location. Expected rating: Everyone / PEGI 3 / IARC 3+ |
@@ -142,9 +142,10 @@ Please keep the app installed for at least 14 days. Send bugs or ideas to suppor
 - [ ] Tablet and small phone layouts
 
 ## Privacy policy hosting
-Play needs a public web link to the privacy policy. The page is `docs/privacy-policy.html` (a copy is in
-`store/privacy_policy.html`). Host it under a name you are happy to show, for example a free Google Site
-created with the support account, and paste that link into Play Console.
+The privacy policy is hosted with GitHub Pages from the `docs/` folder of this repo:
+https://pradeepg21.github.io/rajarani/privacy-policy.html
+Paste this link into Play Console → Policy → App content → Privacy policy. Edits to `docs/privacy-policy.html`
+go live a minute or two after they are pushed to `main`.
 
 ## Keep safe (never upload to GitHub)
 - `keystore/upload-keystore.jks` and `keystore.properties`: the upload key and its password. Back them up
