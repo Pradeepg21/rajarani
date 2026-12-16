@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app"
+    android:orientation="vertical">
+
+    <include layout="@layout/top_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingBottom="24dp">
+
+            <LinearLayout
+                android:id="@+id/humansBlock"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView style="@style/RR.Section" android:text="@string/sec_humans" />
+
+                <RadioGroup
+                    android:id="@+id/humans"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton android:id="@+id/h2" style="@style/RR.Choice" android:text="2" />
+                    <RadioButton android:id="@+id/h3" style="@style/RR.Choice" android:text="3" />
+                    <RadioButton android:id="@+id/h4" style="@style/RR.Choice" android:layout_marginEnd="0dp" android:text="4" />
+                </RadioGroup>
+            </LinearLayout>
+
+            <TextView android:id="@+id/namesTitle" style="@style/RR.Section" android:text="@string/sec_players" />
+
+            <LinearLayout
+                android:id="@+id/names"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/cpuNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cpu_note"
+                android:textColor="#CCFFF4DC"
+                android:textSize="13sp" />
+
+            <TextView style="@style/RR.Section" android:text="@string/sec_rounds" />
+
+            <RadioGroup
+                android:id="@+id/rounds"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton android:id="@+id/r5" style="@style/RR.Choice" android:text="5" />
+                <RadioButton android:id="@+id/r10" style="@style/RR.Choice" android:text="10" />
+                <RadioButton android:id="@+id/r15" style="@style/RR.Choice" android:text="15" />
+                <RadioButton android:id="@+id/r20" style="@style/RR.Choice" android:layout_marginEnd="0dp" android:text="20" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/btnStart"
+                style="@style/RR.Button"
+                android:layout_marginTop="30dp"
+                android:text="@string/start" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

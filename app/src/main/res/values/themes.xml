@@ -1,0 +1,158 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Rajarani" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnPrimary">@color/maroon_deep</item>
+        <item name="colorPrimaryContainer">@color/maroon</item>
+        <item name="colorOnPrimaryContainer">@color/gold_light</item>
+        <item name="colorSecondary">@color/gold_light</item>
+        <item name="colorOnSecondary">@color/maroon_deep</item>
+        <item name="colorSurface">@color/maroon_dark</item>
+        <item name="colorOnSurface">@color/cream</item>
+        <item name="android:colorBackground">@color/maroon_deep</item>
+        <item name="android:windowBackground">@drawable/bg_app</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.RR.Dialog</item>
+    </style>
+
+    <style name="Theme.Rajarani.Splash" parent="Theme.Rajarani" />
+
+    <style name="ThemeOverlay.RR.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/maroon_dark</item>
+        <item name="colorSurfaceContainerHigh">@color/maroon_dark</item>
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnSurface">@color/cream</item>
+        <item name="colorOnSurfaceVariant">@color/paper_dark</item>
+    </style>
+
+    <style name="RR" />
+
+    <!-- Bilingual two-line action button (TextView based for full styling control). -->
+    <style name="RR.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">58dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/bg_button_gold</item>
+        <item name="android:textColor">@color/maroon_deep</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:tag">bi</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+
+    <style name="RR.Button.Dark">
+        <item name="android:background">@drawable/bg_button_dark</item>
+        <item name="android:textColor">@color/gold_light</item>
+    </style>
+
+    <style name="RR.MenuCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@drawable/bg_menu_card</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:elevation">3dp</item>
+    </style>
+
+    <style name="RR.MenuIcon">
+        <item name="android:layout_width">54dp</item>
+        <item name="android:layout_height">54dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:background">@drawable/bg_icon_circle</item>
+        <item name="tint">@color/maroon_deep</item>
+        <item name="android:layout_marginEnd">14dp</item>
+    </style>
+
+    <style name="RR.MenuTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/cream</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="RR.MenuSub">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/gold_light</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="RR.RoundIcon">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:background">@drawable/bg_round_icon</item>
+        <item name="tint">@color/gold_light</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+    </style>
+
+    <style name="RR.IconLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/cream</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
+
+    <style name="RR.Section">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/gold_light</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">18dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="RR.Input">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:textColor">@color/cream</item>
+        <item name="android:textColorHint">#99FFF4DC</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:maxLength">16</item>
+        <item name="android:inputType">textPersonName|textCapWords</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+    <style name="RR.Choice">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:button">@null</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/bg_choice</item>
+        <item name="android:textColor">@color/choice_text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+
+    <style name="RR.TopIcon">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@drawable/bg_round_icon</item>
+        <item name="tint">@color/gold_light</item>
+        <item name="android:layout_marginStart">6dp</item>
+    </style>
+</resources>

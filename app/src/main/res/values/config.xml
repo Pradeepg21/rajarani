@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Firebase Realtime Database URL for internet play, e.g.
+         https://your-project-default-rtdb.asia-southeast1.firebasedatabase.app
+         Leave empty to hide internet play. -->
+    <string name="firebase_db_url" translatable="false"></string>
+</resources>

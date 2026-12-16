@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_game">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Top bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="4dp">
+
+            <ImageView
+                android:id="@+id/btnExit"
+                style="@style/RR.TopIcon"
+                android:layout_marginStart="0dp"
+                android:contentDescription="Exit"
+                android:src="@drawable/ic_close" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/roundEn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/cream"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/roundHi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/yatra_one"
+                    android:textColor="@color/gold_light"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/btnSound"
+                style="@style/RR.TopIcon"
+                android:contentDescription="Sound"
+                android:src="@drawable/ic_volume" />
+
+            <ImageView
+                android:id="@+id/btnBoard"
+                style="@style/RR.TopIcon"
+                android:contentDescription="Scoreboard"
+                android:src="@drawable/ic_leaderboard" />
+
+            <ImageView
+                android:id="@+id/btnRules"
+                style="@style/RR.TopIcon"
+                android:contentDescription="Rule book"
+                android:src="@drawable/ic_rulebook" />
+        </LinearLayout>
+
+        <com.satya.rajarani.ui.TableView
+            android:id="@+id/table"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Status panel -->
+        <LinearLayout
+            android:id="@+id/panel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/bg_panel"
+            android:gravity="center_vertical"
+            android:minHeight="84dp"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/msgEn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/cream"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/msgHi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/gold_light"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnAction"
+                style="@style/RR.Button"
+                android:layout_width="wrap_content"
+                android:layout_marginStart="10dp"
+                android:minWidth="130dp"
+                android:minHeight="54dp"
+                android:textSize="15sp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Pass-the-phone curtain (friends mode) -->
+    <LinearLayout
+        android:id="@+id/curtain"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_app"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:visibility="gone">
+
+        <com.satya.rajarani.ui.ChitView
+            android:id="@+id/curtainChit"
+            android:layout_width="160dp"
+            android:layout_height="120dp" />
+
+        <TextView
+            android:id="@+id/curtainEn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:textColor="@color/cream"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/curtainHi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/yatra_one"
+            android:gravity="center"
+            android:textColor="@color/gold_light"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/curtainBtn"
+            style="@style/RR.Button"
+            android:layout_width="wrap_content"
+            android:layout_marginTop="30dp"
+            android:minWidth="240dp" />
+    </LinearLayout>
+
+    <!-- Private chit reveal -->
+    <LinearLayout
+        android:id="@+id/reveal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/scrim"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/revealEn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/cream"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/revealHi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            android:fontFamily="@font/yatra_one"
+            android:gravity="center"
+            android:textColor="@color/gold_light"
+            android:textSize="22sp" />
+
+        <com.satya.rajarani.ui.ChitView
+            android:id="@+id/revealChit"
+            android:layout_width="240dp"
+            android:layout_height="320dp" />
+
+        <TextView
+            android:id="@+id/revealBtn"
+            style="@style/RR.Button"
+            android:layout_width="wrap_content"
+            android:layout_marginTop="20dp"
+            android:minWidth="220dp" />
+    </LinearLayout>
+
+    <!-- Final result -->
+    <ScrollView
+        android:id="@+id/finalPanel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/scrim"
+        android:clickable="true"
+        android:fillViewport="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <LinearLayout
+                android:id="@+id/finalCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_paper"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <ImageView
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:src="@drawable/ic_trophy"
+                    app:tint="@color/gold_dark"
+                    android:importantForAccessibility="no" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/yatra_one"
+                    android:text="@string/game_over"
+                    android:textColor="@color/maroon"
+                    android:textSize="24sp" />
+
+                <TextView
+                    android:id="@+id/winnerText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:fontFamily="@font/kalam_bold"
+                    android:gravity="center"
+                    android:textColor="@color/ink"
+                    android:textSize="20sp" />
+
+                <LinearLayout
+                    android:id="@+id/standings"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnAgain"
+                style="@style/RR.Button"
+                android:layout_marginTop="20dp"
+                android:text="@string/play_again" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnFinalBoard"
+                    style="@style/RR.Button.Dark"
+                    android:layout_width="0dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:text="@string/scoreboard"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/btnHome"
+                    style="@style/RR.Button.Dark"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:text="@string/home"
+                    android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app">
+
+    <com.satya.rajarani.ui.MandalaView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center_horizontal"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingStart="22dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="22dp"
+            android:paddingBottom="20dp">
+
+            <FrameLayout
+                android:id="@+id/logoChits"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginTop="8dp"
+                android:clipChildren="false" />
+
+            <TextView
+                android:id="@+id/titleHi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/yatra_one"
+                android:gravity="center"
+                android:shadowColor="#AA000000"
+                android:shadowDy="3"
+                android:shadowRadius="6"
+                android:text="@string/title_hi"
+                android:textColor="@color/gold_light"
+                android:textSize="34sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:letterSpacing="0.14"
+                android:text="@string/title_en"
+                android:textColor="@color/cream"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="6dp"
+                android:gravity="center"
+                android:text="@string/tagline"
+                android:textColor="#CCFFF4DC"
+                android:textSize="13sp" />
+
+            <LinearLayout android:id="@+id/btnComputer" style="@style/RR.MenuCard">
+                <ImageView style="@style/RR.MenuIcon" android:src="@drawable/ic_computer" android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/RR.MenuTitle" android:text="@string/m_cpu_en" />
+                    <TextView style="@style/RR.MenuSub" android:text="@string/m_cpu_hi" />
+                </LinearLayout>
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" app:tint="@color/gold" android:importantForAccessibility="no" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/btnFriends" style="@style/RR.MenuCard">
+                <ImageView style="@style/RR.MenuIcon" android:src="@drawable/ic_people" android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/RR.MenuTitle" android:text="@string/m_friends_en" />
+                    <TextView style="@style/RR.MenuSub" android:text="@string/m_friends_hi" />
+                </LinearLayout>
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" app:tint="@color/gold" android:importantForAccessibility="no" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/btnOnline" style="@style/RR.MenuCard">
+                <ImageView style="@style/RR.MenuIcon" android:src="@drawable/ic_globe" android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/RR.MenuTitle" android:text="@string/m_online_en" />
+                    <TextView style="@style/RR.MenuSub" android:text="@string/m_online_hi" />
+                </LinearLayout>
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" app:tint="@color/gold" android:importantForAccessibility="no" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="horizontal">
+
+                <LinearLayout android:id="@+id/btnRules" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:clickable="true" android:focusable="true">
+                    <ImageView style="@style/RR.RoundIcon" android:src="@drawable/ic_rulebook" android:duplicateParentState="true" android:importantForAccessibility="no" />
+                    <TextView style="@style/RR.IconLabel" android:text="@string/i_rules" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btnHelp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:clickable="true" android:focusable="true">
+                    <ImageView style="@style/RR.RoundIcon" android:src="@drawable/ic_help" android:duplicateParentState="true" android:importantForAccessibility="no" />
+                    <TextView style="@style/RR.IconLabel" android:text="@string/i_help" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btnScores" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:clickable="true" android:focusable="true">
+                    <ImageView style="@style/RR.RoundIcon" android:src="@drawable/ic_leaderboard" android:duplicateParentState="true" android:importantForAccessibility="no" />
+                    <TextView style="@style/RR.IconLabel" android:text="@string/i_scores" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btnSettings" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:clickable="true" android:focusable="true">
+                    <ImageView style="@style/RR.RoundIcon" android:src="@drawable/ic_settings" android:duplicateParentState="true" android:importantForAccessibility="no" />
+                    <TextView style="@style/RR.IconLabel" android:text="@string/i_settings" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/version"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:textColor="#88FFF4DC"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

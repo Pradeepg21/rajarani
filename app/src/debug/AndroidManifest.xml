@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: lets adb open game situations directly for store screenshots. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <activity android:name=".ui.GameActivity" android:exported="true" tools:replace="android:exported" />
+        <activity android:name=".ui.RulesActivity" android:exported="true" tools:replace="android:exported" />
+        <activity android:name=".ui.HelpActivity" android:exported="true" tools:replace="android:exported" />
+        <activity android:name=".ui.HistoryActivity" android:exported="true" tools:replace="android:exported" />
+        <activity android:name=".ui.SetupActivity" android:exported="true" tools:replace="android:exported" />
+        <activity android:name=".ui.OnlineActivity" android:exported="true" tools:replace="android:exported" />
+    </application>
+</manifest>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="maroon">#FF7B1E24</color>
+    <color name="maroon_dark">#FF3A0A0E</color>
+    <color name="maroon_deep">#FF1E0406</color>
+    <color name="gold">#FFE0B04A</color>
+    <color name="gold_light">#FFF5D27A</color>
+    <color name="gold_dark">#FF9C6F1A</color>
+    <color name="paper">#FFF6ECD2</color>
+    <color name="paper_dark">#FFE6D5AE</color>
+    <color name="ink">#FF1D2B5A</color>
+    <color name="ink_brown">#FF4A2A0A</color>
+    <color name="cream">#FFFFF4DC</color>
+    <color name="felt">#FF1E5B3A</color>
+    <color name="wood">#FF3B2210</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="scrim">#CC120204</color>
+    <color name="card_dark">#55000000</color>
+    <color name="ic_launcher_background">#FF7B1E24</color>
+</resources>

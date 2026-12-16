@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app"
+    android:orientation="vertical">
+
+    <include layout="@layout/top_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingBottom="24dp">
+
+            <!-- Step 1: name + host or join -->
+            <LinearLayout
+                android:id="@+id/panelChoose"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView style="@style/RR.Section" android:text="@string/sec_your_name" />
+
+                <EditText
+                    android:id="@+id/myName"
+                    style="@style/RR.Input"
+                    android:hint="@string/name_hint"
+                    android:importantForAutofill="no" />
+
+                <!-- Internet: room code -->
+                <LinearLayout
+                    android:id="@+id/internetBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView style="@style/RR.Section" android:text="@string/sec_internet" />
+
+                    <LinearLayout android:id="@+id/btnCreateRoom" style="@style/RR.MenuCard">
+                        <ImageView style="@style/RR.MenuIcon" android:src="@drawable/ic_globe" android:importantForAccessibility="no" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/RR.MenuTitle" android:text="@string/create_room_en" />
+                            <TextView style="@style/RR.MenuSub" android:text="@string/create_room_hi" />
+                        </LinearLayout>
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" app:tint="@color/gold" android:importantForAccessibility="no" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/codeInput"
+                            style="@style/RR.Input"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/kalam_bold"
+                            android:hint="@string/code_hint"
+                            android:importantForAutofill="no"
+                            android:inputType="textCapCharacters|textNoSuggestions|textVisiblePassword"
+                            android:letterSpacing="0.15"
+                            android:maxLength="6" />
+
+                        <TextView
+                            android:id="@+id/btnJoinCode"
+                            style="@style/RR.Button"
+                            android:layout_width="wrap_content"
+                            android:layout_height="52dp"
+                            android:layout_marginStart="10dp"
+                            android:minHeight="52dp"
+                            android:text="@string/join_btn"
+                            android:textSize="15sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView style="@style/RR.Section" android:text="@string/sec_wifi" />
+
+                <LinearLayout android:id="@+id/btnHost" style="@style/RR.MenuCard">
+                    <ImageView style="@style/RR.MenuIcon" android:src="@drawable/ic_wifi" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/RR.MenuTitle" android:text="@string/host_en" />
+                        <TextView style="@style/RR.MenuSub" android:text="@string/host_hi" />
+                    </LinearLayout>
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" app:tint="@color/gold" android:importantForAccessibility="no" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btnJoin" style="@style/RR.MenuCard">
+                    <ImageView style="@style/RR.MenuIcon" android:src="@drawable/ic_people" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/RR.MenuTitle" android:text="@string/join_en" />
+                        <TextView style="@style/RR.MenuSub" android:text="@string/join_hi" />
+                    </LinearLayout>
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" app:tint="@color/gold" android:importantForAccessibility="no" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Host lobby -->
+            <LinearLayout
+                android:id="@+id/panelHost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView style="@style/RR.Section" android:text="@string/room_ready" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_paper"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/hostIpLabel"
+                        android:text="@string/host_ip_label"
+                        android:textColor="@color/ink_brown"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/hostIp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/kalam_bold"
+                        android:textColor="@color/ink"
+                        android:textIsSelectable="true"
+                        android:textSize="28sp" />
+
+                    <TextView
+                        android:id="@+id/btnShareCode"
+                        style="@style/RR.Button"
+                        android:layout_marginTop="10dp"
+                        android:text="@string/share_code"
+                        android:textSize="15sp"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <TextView style="@style/RR.Section" android:text="@string/sec_players" />
+
+                <LinearLayout
+                    android:id="@+id/hostSeats"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView style="@style/RR.Section" android:text="@string/sec_rounds" />
+
+                <RadioGroup
+                    android:id="@+id/rounds"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton android:id="@+id/r5" style="@style/RR.Choice" android:text="5" />
+                    <RadioButton android:id="@+id/r10" style="@style/RR.Choice" android:text="10" />
+                    <RadioButton android:id="@+id/r15" style="@style/RR.Choice" android:text="15" />
+                    <RadioButton android:id="@+id/r20" style="@style/RR.Choice" android:layout_marginEnd="0dp" android:text="20" />
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/cpu_note"
+                    android:textColor="#CCFFF4DC"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/btnStartOnline"
+                    style="@style/RR.Button"
+                    android:layout_marginTop="22dp"
+                    android:text="@string/start_online" />
+            </LinearLayout>
+
+            <!-- Join: list of rooms + manual address -->
+            <LinearLayout
+                android:id="@+id/panelJoin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/joinStatus"
+                    style="@style/RR.Section"
+                    android:text="@string/searching" />
+
+                <ProgressBar
+                    android:id="@+id/joinProgress"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center_horizontal"
+                    android:indeterminateTint="@color/gold" />
+
+                <LinearLayout
+                    android:id="@+id/rooms"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView style="@style/RR.Section" android:text="@string/manual_ip" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/ipInput"
+                        style="@style/RR.Input"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:digits="0123456789."
+                        android:hint="@string/ip_hint"
+                        android:importantForAutofill="no"
+                        android:inputType="number"
+                        android:maxLength="15" />
+
+                    <TextView
+                        android:id="@+id/btnJoinIp"
+                        style="@style/RR.Button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="52dp"
+                        android:layout_marginStart="10dp"
+                        android:minHeight="52dp"
+                        android:text="@string/join_btn"
+                        android:textSize="15sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Joined, waiting for the host -->
+            <LinearLayout
+                android:id="@+id/panelWaiting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView style="@style/RR.Section" android:text="@string/waiting_host" />
+
+                <TextView
+                    android:id="@+id/waitRoom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:gravity="center"
+                    android:textColor="@color/gold"
+                    android:textSize="15sp" />
+
+                <ProgressBar
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center_horizontal"
+                    android:indeterminateTint="@color/gold" />
+
+                <LinearLayout
+                    android:id="@+id/waitSeats"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_stat"
+                android:padding="14dp"
+                android:id="@+id/onlineTip"
+                android:text="@string/online_tip"
+                android:textColor="#DDFFF4DC"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

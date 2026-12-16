@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Raja Mantri Chor Sipahi</string>
+    <string name="title_hi">राजा मंत्री चोर सिपाही</string>
+    <string name="title_en">RAJA MANTRI CHOR SIPAHI</string>
+    <string name="tagline">The classic Indian chit game • पर्चियों का मज़ेदार खेल</string>
+
+    <string name="m_cpu_en">Play vs Computer</string>
+    <string name="m_cpu_hi">कंप्यूटर के साथ खेलें</string>
+    <string name="m_friends_en">Play with Friends</string>
+    <string name="m_friends_hi">दोस्तों के साथ (एक ही फ़ोन पर)</string>
+    <string name="m_online_en">Play Online</string>
+    <string name="m_online_hi">ऑनलाइन खेलें — इंटरनेट या Wi-Fi</string>
+
+    <string name="i_rules">Rule Book\nनियम</string>
+    <string name="i_help">Help\nमदद</string>
+    <string name="i_scores">Scoreboard\nस्कोरबोर्ड</string>
+    <string name="i_settings">Settings\nसेटिंग्स</string>
+
+    <string name="sec_players">Players • खिलाड़ी</string>
+    <string name="sec_your_name">Your name • आपका नाम</string>
+    <string name="sec_humans">How many people? • कितने लोग खेलेंगे?</string>
+    <string name="sec_rounds">Rounds • राउंड</string>
+    <string name="cpu_note">Empty seats are played by the computer.\nखाली जगह पर कंप्यूटर खेलेगा।</string>
+    <string name="name_hint">Enter name / नाम लिखें</string>
+    <string name="start">Start Game\nखेल शुरू करें</string>
+
+    <string name="host_en">Host on Wi-Fi</string>
+    <string name="host_hi">गेम होस्ट करें — दोस्त आपसे जुड़ेंगे</string>
+    <string name="join_en">Find Games Nearby</string>
+    <string name="join_hi">दोस्त के गेम से जुड़ें</string>
+    <string name="online_tip">Internet: create a room and send the 6-letter code to your friends. They can be anywhere, on any Wi-Fi or mobile data.\nWi-Fi: all phones on the same Wi-Fi or the host\'s hotspot. No internet needed.\n\nइंटरनेट: रूम बनाएँ और 6 अक्षर का कोड दोस्तों को भेजें। वे कहीं भी, किसी भी Wi-Fi या मोबाइल डेटा पर हो सकते हैं।\nWi-Fi: सभी फ़ोन एक ही Wi-Fi या होस्ट के हॉटस्पॉट पर। इंटरनेट की ज़रूरत नहीं।</string>
+    <string name="online_tip_lan">All phones must be on the same Wi-Fi, or connected to the host\'s mobile hotspot. No internet data is used.\n\nसभी फ़ोन एक ही Wi-Fi पर हों, या होस्ट के हॉटस्पॉट से जुड़े हों। इंटरनेट डेटा खर्च नहीं होता।</string>
+    <string name="sec_internet">Play over the internet • इंटरनेट पर खेलें</string>
+    <string name="sec_wifi">Same Wi-Fi or hotspot • एक ही Wi-Fi / हॉटस्पॉट</string>
+    <string name="create_room_en">Create a Room</string>
+    <string name="create_room_hi">रूम बनाएँ — दोस्तों को कोड भेजें</string>
+    <string name="code_hint">Room code • रूम कोड</string>
+    <string name="code_label">Room code — friends type this to join • रूम कोड — दोस्त यह कोड डालकर जुड़ें</string>
+    <string name="share_code">Share Code\nकोड भेजें</string>
+    <string name="room_ready">Your room is open • आपका रूम खुला है</string>
+    <string name="host_ip_label">Friends can join with this address • दोस्त इस पते से जुड़ सकते हैं</string>
+    <string name="start_online">Start Game\nखेल शुरू करें</string>
+    <string name="searching">Searching for games nearby…\nआस-पास के गेम खोज रहे हैं…</string>
+    <string name="manual_ip">Or type the host address • या होस्ट का पता लिखें</string>
+    <string name="ip_hint">e.g. 192.168.1.5</string>
+    <string name="join_btn">Join\nजुड़ें</string>
+    <string name="waiting_host">Connected! Waiting for the host to start…\nजुड़ गए! होस्ट के शुरू करने का इंतज़ार…</string>
+
+    <string name="next_round">Next Round\nअगला राउंड</string>
+    <string name="final_result">Final Result\nअंतिम परिणाम</string>
+    <string name="play_again">Play Again\nफिर से खेलें</string>
+    <string name="home">Main Menu\nमुख्य मेनू</string>
+    <string name="scoreboard">Scoreboard\nस्कोरबोर्ड</string>
+    <string name="ok_hide">Fold &amp; Hide\nमोड़ कर छुपाएँ</string>
+    <string name="ok">OK\nठीक है</string>
+    <string name="game_over">Game Over • खेल समाप्त</string>
+    <string name="clear_history">Clear History\nइतिहास मिटाएँ</string>
+    <string name="no_games">No games played yet.\nअभी तक कोई खेल नहीं खेला गया।</string>
+    <string name="games_played">Games\nखेले</string>
+    <string name="games_won">Wins\nजीत</string>
+    <string name="best_score">Best\nसर्वश्रेष्ठ</string>
+</resources>
